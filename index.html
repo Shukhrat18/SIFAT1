@@ -200,6 +200,80 @@ function toggleTheme() {
   body.light .btn-success { color: #fff; background: linear-gradient(135deg, #16a34a, #0f8c3e); }
   body.light .summary-card { background:#f7fbff; }
 
+  /* ── Mobile / Phone Adaptation ── */
+  @media (max-width: 640px) {
+    body { padding: 12px 10px; }
+    h1 { font-size: 1.05rem; letter-spacing: 1px; }
+    .subtitle { font-size: 0.76rem; margin-bottom: 14px; }
+
+    /* Topbar */
+    .topbar { margin-bottom: 4px; }
+    .theme-toggle { padding: 7px 11px; font-size: 0.85rem; }
+    .theme-toggle .theme-label { font-size: 0.72rem; }
+
+    /* Tabs */
+    .tabs { gap: 5px; margin-bottom: 12px; }
+    .tab-btn { padding: 8px 10px; font-size: 0.78rem; flex: 1 1 auto; text-align: center; letter-spacing: 0; }
+
+    /* Card */
+    .card { padding: 12px 10px; margin-bottom: 10px; border-radius: 10px; }
+    .card-title { font-size: 0.62rem; margin-bottom: 10px; letter-spacing: 2px; }
+
+    /* Upload */
+    .upload-zone { padding: 18px 10px; }
+    .upload-icon { font-size: 1.8rem; margin-bottom: 6px; }
+    .upload-zone p { font-size: 0.82rem; }
+
+    /* Sheet chips */
+    .sheet-chip { padding: 5px 10px; font-size: 0.74rem; }
+    .select-actions { flex-wrap: wrap; gap: 6px; }
+
+    /* Stats row — keep 3 cols but tighter */
+    .stats-row { gap: 5px; }
+    .stat-box { padding: 8px 4px; }
+    .stat-box .val { font-size: 1.05rem; }
+    .stat-box .lbl { font-size: 0.6rem; }
+
+    /* Targets → 1 column on phone */
+    .targets-grid { grid-template-columns: 1fr; gap: 10px; }
+    .input-wrap input { font-size: 0.95rem; padding: 9px 32px 9px 11px; }
+
+    /* Dual summary → stack */
+    .dual-summary { grid-template-columns: 1fr; }
+
+    /* Settings grid → 1 column */
+    .settings-grid { grid-template-columns: 1fr; }
+
+    /* Action buttons → stack */
+    .settings-actions { flex-direction: column; gap: 8px; }
+    .btn-half { flex: 1 1 100%; width: 100%; }
+    .btn { padding: 12px; font-size: 0.78rem; letter-spacing: 1px; }
+
+    /* Tables — horizontal scroll */
+    .group-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; white-space: nowrap; font-size: 0.74rem; }
+    .group-table th, .group-table td { padding: 6px 8px; }
+
+    /* Subject grid */
+    .subject-grid { grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); }
+
+    /* Variation & zero wrap */
+    .variation-wrap { padding: 10px; }
+    .variation-wrap label { font-size: 0.68rem; }
+    .zero-wrap { padding: 10px; }
+    .zero-wrap label { font-size: 0.68rem; }
+
+    /* Log */
+    .log { font-size: 0.70rem; max-height: 100px; padding: 10px; }
+
+    /* Print preview */
+    .print-preview-shell { overflow-x: auto; -webkit-overflow-scrolling: touch; padding: 10px; }
+
+    /* Summary cards */
+    .summary-card { padding: 10px; }
+    .summary-card h3 { font-size: 0.72rem; }
+    .summary-card p { font-size: 0.76rem; }
+  }
+
 </style>
 </head>
 <body>
